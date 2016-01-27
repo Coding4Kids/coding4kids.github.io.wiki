@@ -1,5 +1,7 @@
 Bem-vindo!
   
+![Sense HAT](https://www.raspberrypi.org/wp-content/uploads/2015/06/astro-pi-hat.png)
+  
 Guiões Disponíveis em dificuldade crescente
 
 Fácil:
@@ -24,6 +26,6 @@ Avançada:
 * [Sense HAT Minecraft Map](https://www.raspberrypi.org/learning/sense-hat-minecraft-map/)
 * [Sense HAT Marble Maze](https://www.raspberrypi.org/learning/sense-hat-marble-maze/)
 * [Sense HAT Puzzle Box](https://www.raspberrypi.org/learning/sense-hat-puzzle-box/)
-
+  
 Ficaste curioso?  
 Podes encontrar [aqui](https://www.raspberrypi.org/resources/) mais projetos.
