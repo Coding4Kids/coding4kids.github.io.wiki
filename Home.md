@@ -6,6 +6,6 @@
 
 |Nome do Projeto  |Destinatários  |Hiperligação  |  
 |---|---|---|  
-|Universidade Júnior - Programar é Fácil  |Estudantes dos 10 aos 15 anos de idade  |[Github](/NunoFilipeSantos/coding4kids/wiki/Universidade-Júnior)|  
-|Make a Bit 2016 | Estudantes de 15 anos de idade ou mais |[Github](/NunoFilipeSantos/coding4kids/wiki/Make-a-Bit-2016) |  
+|Universidade Júnior - Programar é Fácil  |Estudantes dos 10 aos 15 anos de idade  |[Github](/Coding4Kids/coding4kids/wiki/Universidade-Júnior)|  
+|Make a Bit 2016 | Estudantes de 15 anos de idade ou mais |[Github](/Coding4Kids/coding4kids/wiki/Make-a-Bit-2016) |  
 |Dinamização do Ensino da Programação |Professores de TIC e Universitários |[Github](/Coding4Kids/dinamizacaoensinoprogramacao) |  
