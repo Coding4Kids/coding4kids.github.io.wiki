@@ -1,12 +1,11 @@
-### Bem-vindo à Dinamização do Ensino de Programação.  
+### Bem-vindo ao projeto Coding 4 Kids.  
   
 ![Hello World](http://www.cryptprogramming.com/wp-content/uploads/2014/12/hello-world_cryptprogramming.jpg)  
   
-Entre 10 aos 15 anos de idade:  
-[Universidade Júnior](/NunoFilipeSantos/coding4kids/wiki/Universidade-Júnior)  
-  
-15+ anos de idade:  
-[Make a Bit 2016](/NunoFilipeSantos/coding4kids/wiki/Make-a-Bit-2016)
+#### Visita os vários projetos!
 
-Professores de TIC e Universitários:  
-[Dinamização do Ensino da Programação](/Coding4Kids/dinamizacaoensinoprogramacao)
+|Nome do Projeto  |Destinatários  |Hiperligação  |  
+|---|---|---|  
+|Universidade Júnior - Programar é Fácil  |Estudantes dos 10 aos 15 anos de idade  |[Github](/NunoFilipeSantos/coding4kids/wiki/Universidade-Júnior)|  
+|Make a Bit 2016 | Estudantes de 15 anos de idade ou mais |[Github](/NunoFilipeSantos/coding4kids/wiki/Make-a-Bit-2016) |  
+|Dinamização do Ensino da Programação |Professores de TIC e Universitários |[Github](/Coding4Kids/dinamizacaoensinoprogramacao) |  
