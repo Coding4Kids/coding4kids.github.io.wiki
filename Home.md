@@ -8,4 +8,5 @@
 |---|---|---|  
 |Programar é Fácil (Universidade Júnior)  |Estudantes dos 10 aos 15 anos de idade  |[Github](/Coding4Kids/coding4kids/wiki/Universidade-Júnior)|  
 |Make a Bit 2016 | Estudantes de 15 anos de idade ou mais |[Github](/Coding4Kids/coding4kids/wiki/Make-a-Bit-2016) |  
-|Dinamização do Ensino da Programação |Professores de TIC e Universitários |[Github](/Coding4Kids/dinamizacaoensinoprogramacao) |  
+|Dinamização do Ensino da Programação |Professores de TIC e Universitários |[Github](/Coding4Kids/dinamizacaoensinoprogramacao/wiki) |  
+|Hackathon Cidade + Inteligente |[Github](/Coding4Kids/cidadeinteligente/wiki) |  
