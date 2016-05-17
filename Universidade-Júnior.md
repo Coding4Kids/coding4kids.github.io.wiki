@@ -1,4 +1,4 @@
-![Universidade Júnior](http://universidadejunior.up.pt/themed/ujunior2008/img/front/logo_ujunior.png)
+![Universidade Júnior](https://universidadejunior.up.pt/images/ujunior-logo.png)
   
 [Apresentação](http://bit.ly/ujuniorapresentacao)  
   
